@@ -1,55 +1,31 @@
 #EXTM3U url-tvg="https://iptvx.one/EPG"
-#EXTINF:-1 group-title="Общие", loganettv strawberry
-https://t.me/loganettv_support
-#EXTINF:-1 group-title="Общие", telegram - t.me/loganettv_original
+#EXTINF:-1 group_title="Общие", loganettv strawberry
+https://t.me/loganettv_support2
+#EXTINF:-1 group_title="Общие", telegram - https://t.me/loganettv_original
 https://t.me/loganettv_original
-#EXTINF:-1 group-title="Эротика", Adult IPTV Big Ass
-http://cdn.adultiptv.net/bigass.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Big Dick
 http://cdn.adultiptv.net/bigdick.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Big Tits
-http://live.redtraffic.xyz/bigtits.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Blonde
 http://cdn.adultiptv.net/blonde.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Blowjob
-http://cdn.adultiptv.net/blowjob.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Compilation
 http://cdn.adultiptv.net/compilation.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Cuckold
-http://live.redtraffic.xyz/cuckold.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Fetish
 http://cdn.adultiptv.net/fetish.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Hardcore
-http://live.redtraffic.xyz/hardcore.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Interracial
 http://cdn.adultiptv.net/interracial.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Latina
-http://cdn.adultiptv.net/latina.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Lesbian
 http://cdn.adultiptv.net/lesbian.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV Live Cams
-http://cdn.adultiptv.net/livecams.m3u8
 #EXTINF:-1 group-title="Эротика", Adult IPTV Milf
 http://cdn.adultiptv.net/milf.m3u8
-#EXTINF:-1 group-title="Эротика", Adult IPTV POV
-http://cdn.adultiptv.net/pov.m3u8
 #EXTINF:-1 group-title="Эротика" audio-track="rus", Barely Legal
 http://185.23.80.23:8080/BarelyLegal/index.m3u8
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Blue Hustler
+#EXTINF:-1 group-title="Эротика", Blue Hustler
 http://185.23.80.23:8080/BlueHustler/index.m3u8
 #EXTINF:-1 group-title="Эротика" audio-track="rus", Brazzers TV Europe
 http://185.23.80.23:8080/BrazzersTV/index.m3u8
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Brazzers TV Europe HD
-http://193.239.187.102/BRAZZERS/index.m3u8
 #EXTINF:-1 group-title="Эротика" audio-track="rus", Erox
 http://91.205.196.7:8000/play/a032
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Porn Classic
-http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Hustler TV
-http://193.33.39.108:9009/play/a02a
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Private
-http://193.33.39.108:9009/play/a020
-#EXTINF:-1 group-title="Эротика" audio-track="rus", Playboy TV
-http://91.205.196.7:8000/play/a031
-#EXTINF:-1 group-title="Эротика" audio-track="rus", PassionXXX
+#EXTINF:-1 group-title="Эротика", PassionXXX
 http://151.237.83.99:5500/PassionXXX
+#EXTINF:-1 group-title="Эротика", Porn Classic
+http://200.194.238.229:8383/live/pornclassic/playlist.m3u8
