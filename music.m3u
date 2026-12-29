@@ -3,22 +3,22 @@
 https://t.me/loganettv_support2
 #EXTINF:-1 group_title="Общие", telegram - https://t.me/loganettv_original
 https://t.me/loganettv_original
-#EXTINF:-1 group-title="Музыка" tvg-id="1hd" audio-track="rus", 1HD Music HD
-http://176.118.197.101/1HD/index.m3u8
 #EXTINF:-1 group-title="Музыка", Bridge
 http://5.188.159.128:8070/bridgetv/index.m3u8
 #EXTINF:-1 group-title="Музыка", Bridge HD
 https://autopilot.catcast.tv/content/42198/index.m3u8?token=713d8b5e3114ade892aacd3056ebadb5
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Bridge Classic
-https://fs.uplink.kz/bridge_classic/mono.m3u8?token=onlinetv2
+http://5.188.159.128:8070/Bridge_TV_Hits/index.m3u8
+#EXTINF:-1 group-title="Музыка", Bridge Deluxe
+https://cdn.rostelekom-cdn.sbs/live/3sDmHEQOMOVE_K8z.m3u8
 #EXTINF:-1 group-title="Музыка", Bridge Deluxe HD
 http://5.188.159.128:8070/Bridge_TV_Deluxe/index.m3u8
 #EXTINF:-1 group-title="Музыка", Bridge Hits
 http://5.188.159.128:8070/Bridge_TV_Hits/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Музыка", Bridge Rock
 http://178.134.1.158:8081/BRIDGEROCK/index.m3u8
-#EXTINF:-1 group-title="Музыка" audio-track="rus", CHD RU Rock HD
-http://194.26.229.213/chdtv_ru_rock/index.m3u8
+#EXTINF:-1 group-title="Музыка" audio-track="rus", Clubbing TV
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Clubbing TV HD
 http://46.151.151.250:9201
 #EXTINF:-1 group-title="Музыка", Deluxe Dance HD
@@ -33,8 +33,6 @@ https://58f12ffd2447a.streamlock.net/KKTV01/livestream/playlist.m3u8
 https://58f12ffd2447a.streamlock.net/KKMulti/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Музыка", kronehit
 http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b1628000.m3u8
-#EXTINF:-1 group-title="Музыка" audio-track="rus", Live Music Channel HD
-http://46.53.200.153:7777/play/Live_music_channel/index.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Maidan
 http://live-maidantv.cdnvideo.ru/maidantv/maidantv.smil/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Mezzo HD
@@ -51,10 +49,10 @@ https://autopilot.catcast.tv/content/50106/index.m3u8?token=2df376ff00f3695783f6
 https://autopilot.catcast.tv/content/51040/index.m3u8?token=65fc6b22479645b12c3c5670f5b04425
 #EXTINF:-1 group-title="Музыка", MTV Hits
 https://autopilot.catcast.tv/content/50344/index.m3u8?token=945efa383de35ea586dfb65b401315e3
-#EXTINF:-1 group-title="Музыка", MTV Live HD
-http://23.237.104.106:8080/USA_MTV_LIVE/index.m3u8
 #EXTINF:-1 group-title="Музыка", Radio M2O
 http://streamcdnm5-4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/index.m3u8
+#EXTINF:-1 group-title="Музыка" audio-track="rus", RU.TV
+http://185.121.1.163:8083/RuTV/index.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", RU.TV HD
 http://flussonic.mkpnet.ru/tv-64b2c4ff13365817/video.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Stingray iConcerts HD
@@ -68,9 +66,11 @@ https://flussonic.mkpnet.ru/tv-3cdc33d3606ba23f/video.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="kuraj", Курай-ТВ
 http://bsttv.bonus-tv.ru/cdn/kurai/playlist.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Матур ТВ
+http://public.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
+#EXTINF:-1 group-title="Музыка" audio-track="rus", Матур ТВ HD
 http://providers.streaming.matur-tv.ru/hls/h264_aac/stream.m3u8
 #EXTINF:-1 group-title="Музыка" audio-track="rus", Муз-ТВ
-http://s7.merlive.am/muztv/index.m3u8
+http://31.131.141.195:8000/play/2100/index.m3u8
 #EXTINF:-1 group-title="Музыка" tvg-id="muztv" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Муз-ТВ +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_MUZTV_7/variant.m3u8
@@ -79,7 +79,7 @@ http://176.113.48.221:8986/84
 #EXTINF:-1 group-title="Музыка", Музыка Первого
 http://91.205.196.18:8000/play/a01y
 #EXTINF:-1 group-title="Музыка" audio-track="rus", О!2
-http://s7.merlive.am/o2tv/index.m3u8
+https://flussonic.mkpnet.ru/tv-0294ab1062723c48/video.m3u8
 #EXTINF:-1 group-title="Музыка", Первый музыкальный
 http://hz1.teleport.cc/HLS/HD.m3u8
 #EXTINF:-1 group-title="Музыка", Первый музыкальный HD

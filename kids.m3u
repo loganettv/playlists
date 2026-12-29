@@ -4,27 +4,23 @@ https://t.me/loganettv_support2
 #EXTINF:-1 group_title="Общие", telegram - https://t.me/loganettv_original
 https://t.me/loganettv_original
 #EXTINF:-1 group-title="Детям" audio-track="rus", Ani
-http://185.46.16.239:8000/Ani
+http://tv.ttk.mx:9049
 #EXTINF:-1 group-title="Детям", Anime TV
 https://autopilot.catcast.tv/content/43382/index.m3u8?token=31bfc5cb69644d457aa25f19ec53f7fe
 #EXTINF:-1 group-title="Детям", Baby Time
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 group-title="Детям", Cartoon Classics
 http://176.113.48.221:8986/142
-#EXTINF:-1 group-title="Детям" audio-track="rus", Cartoon Network HD
-http://s7.merlive.am/CartoonNetwork/index.m3u8
-#EXTINF:-1 group-title="Детям" audio-track="rus", CHD TV HD
-http://194.26.229.213/souzmultfilm/index.m3u8
+#EXTINF:-1 group-title="Детям" audio-track="rus", Cartoon Network
+http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 group-title="Детям", Da Vinci
-http://176.113.48.221:8986/77
+http://tv.ttk.mx:9188
 #EXTINF:-1 group-title="Детям", ducktv
 https://cdn.rostelekom-cdn.sbs/live/PQ3aM5m7ngJuxxRm.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Gulli Girl
 https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 #EXTINF:-1 group-title="Детям", JimJam
 https://cdn.rostelekom-cdn.sbs/live/7jijKPAtuYW54Div.m3u8
-#EXTINF:-1 group-title="Детям", Nick Jr.
-https://cdn.rostelekom-cdn.sbs/live/MOTUcLVXvDqm40rY.m3u8
 #EXTINF:-1 group-title="Детям", Nickelodeon HD
 https://cdn.rostelekom-cdn.sbs/live/Qj5YznGVtqopcj-m.m3u8
 #EXTINF:-1 group-title="Детям", Sumiko HD
@@ -32,7 +28,7 @@ https://hls-stream.tvigle.ru/sumiko/lvl0/index.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", TiJi
 http://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="detsky-mir" audio-track="rus", Детский мир
-http://s7.merlive.am/DetskiMir/index.m3u8
+http://tv.ttk.mx:9063
 #EXTINF:-1 group-title="Детям" tvg-id="detkinoint-tviksel", Детское кино Int.
 http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="karusel", Карусель
@@ -40,8 +36,10 @@ http://31.131.141.195:8000/play/1080/index.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="karusel" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Карусель (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
+#EXTINF:-1 group-title="Детям", Лева HD
+https://cdn.rostelekom-cdn.sbs/live/Y8L4z6PHPSWK5g6Q.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Мама
-http://s7.merlive.am/mama/index.m3u8
+http://tv.ttk.mx:9055
 #EXTINF:-1 group-title="Детям", Мамонтенок
 https://venera.movify.tv/MamontRu/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Детям", Мульт
@@ -55,23 +53,25 @@ https://venera.movify.tv/Multimania_16_9/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 group-title="Детям", Мультимузыка
 http://tv.ttk.mx:9045
 #EXTINF:-1 group-title="Детям" audio-track="rus", О!
-http://195.64.140.147:10124/124
+http://tv.ttk.mx:9092
 #EXTINF:-1 group-title="Детям", Радость моя
 http://radm.mediacdn.ru/cdn/radost/playlist_sdlow.m3u8
 #EXTINF:-1 group-title="Детям", Рыжий
 https://cdn.rostelekom-cdn.sbs/live/BE_I1incw74jhLzN.m3u8
 #EXTINF:-1 group-title="Детям", Смайл ТВ
 https://5d23269b3ec0c.streamlock.net/WEB_Smilik/Smilik.stream/playlist.m3u8
+#EXTINF:-1 group-title="Детям", Советские мультфильмы
+https://cdn.rostelekom-cdn.sbs/live/K4b7fCujUH112TrP.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Солнце
 http://tv.mediacdn.ru/live/solntse/playlist.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="solnce-pl7" catchup="append" catchup-days="7" catchup-source="?utcstart=${start}&utcend=${end}", Солнце +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_DISNEY_7/variant.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", СТС Kids
-http://s7.merlive.am/STSkids/index.m3u8
+http://flussonic.mkpnet.ru/tv-4af112c31b77e2a8/video.m3u8
 #EXTINF:-1 group-title="Детям", СуперГерои
 https://cdn.rostelekom-cdn.sbs/live/oM8s87kVhrg8xAdp.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Тамыр
 https://bstonline.mediacdn.ru/cdn/tamyr/playlist.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Уникум
-http://195.64.140.147:10131/131
+http://tv.ttk.mx:9026
