@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTM3U url-tvg="https://iptvx.one/EPG,https://oneitv.cfd/epg.xml"
 #EXTINF:-1 group_title="Общие", loganettv kids
 https://t.me/loganettv_support2
 #EXTINF:-1 group_title="Общие", telegram - https://t.me/loganettv_original
@@ -23,6 +23,14 @@ https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 https://cdn.rostelekom-cdn.sbs/live/7jijKPAtuYW54Div.m3u8
 #EXTINF:-1 group-title="Детям", Nickelodeon HD
 https://cdn.rostelekom-cdn.sbs/live/Qj5YznGVtqopcj-m.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="one", One
+http://flu.oneitv.cfd:8080/one/index.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="one2", One +2
+http://flu.oneitv.cfd:8080/one2/index.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="one4", One +4
+http://flu.oneitv.cfd:8080/one4/index.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="one7", One +7
+http://flu.oneitv.cfd:8080/one7/index.m3u8
 #EXTINF:-1 group-title="Детям", Sumiko HD
 https://hls-stream.tvigle.ru/sumiko/lvl0/index.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", TiJi

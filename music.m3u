@@ -1,4 +1,4 @@
-#EXTM3U url-tvg="https://iptvx.one/EPG"
+#EXTM3U url-tvg="https://iptvx.one/EPG,https://oneitv.cfd/epg.xml"
 #EXTINF:-1 group_title="Общие", loganettv music
 https://t.me/loganettv_support2
 #EXTINF:-1 group_title="Общие", telegram - https://t.me/loganettv_original
