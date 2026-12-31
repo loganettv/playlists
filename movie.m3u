@@ -9,6 +9,8 @@ http://85.117.61.84/black/index.m3u8
 http://176.100.46.245:90/red/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="sony-tv" audio-track="rus", .Red HD
 http://178.134.1.158:8081/red/index.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="sony-scifi", .Sci-Fi
+https://cdn.rostelekom-cdn.sbs/live/jhNUd7oCZt-Tv2N2.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Amedia 1
 http://85.117.61.84/amedia1/index.m3u8
 #EXTINF:-1 group-title="Кино", Amedia 2
@@ -19,14 +21,14 @@ http://tv.ttk.mx:9156
 https://cdn.rostelekom-cdn.sbs/live/BoiTLpHwll-Qpfat.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Amedia Hit HD
 http://flussonic.mkpnet.ru/tv-8f04998179283ee5/video.m3u8
+#EXTINF:-1 group-title="Кино" audio-track="rus", Amedia Premium
+http://85.117.61.97:8000/play/a013/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Amedia Premium HD
 http://178.217.49.14:6001/play/113/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Bollywood
 https://xykt-fix.github.io/cinerama_edge01/hls/BOLLYWOOD_RU/Movie009.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Cinema
 http://85.117.61.97:8000/play/a01a/index.m3u8
-#EXTINF:-1 group-title="Кино", Comedy Central
-https://autopilot.catcast.tv/content/50064/index.m3u8?token=2d39eed8223d413d061e229d5d14bb37
 #EXTINF:-1 group-title="Кино" audio-track="rus", DetectiveJam HD
 http://88.218.242.237:8001/DetectiveJam_HD
 #EXTINF:-1 group-title="Кино" audio-track="rus", Epic Drama
@@ -37,18 +39,12 @@ http://176.113.48.221:8986/141
 https://cdn.rostelekom-cdn.sbs/live/jIl9xTIhstzERd7l.m3u8
 #EXTINF:-1 group-title="Кино", FilmBox
 http://185.249.173.133:3333/play/a08s/index.m3u8
-#EXTINF:-1 group-title="Кино", FX
-https://cdn.rostelekom-cdn.sbs/live/BXCaLAmtfxYisuO4.m3u8
 #EXTINF:-1 group-title="Кино", FX HD
-http://186.33.57.100:8000/play/a1t9/index.m3u8
+https://cdn.rostelekom-cdn.sbs/live/BXCaLAmtfxYisuO4.m3u8
 #EXTINF:-1 group-title="Кино", Hollywood
 http://176.113.48.221:8986/94
-#EXTINF:-1 group-title="Кино" audio-track="rus", Plan_B HD
-https://cdn.rostelekom-cdn.sbs/live/R8y1dr67XWa-jDM-.m3u8
-#EXTINF:-1 group-title="Кино", Scream
-http://88.218.242.237:8001/Scream_HD
 #EXTINF:-1 group-title="Кино", Scream HD
-http://88.218.242.237:8001/Scream_HD
+https://fr-01.smotret-televizor.sbs/live/TDIgMZzXZbspS6cw.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Shot TV
 http://178.134.1.158:8081/shottv/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Shot TV HD
@@ -59,22 +55,32 @@ https://edge-fast.evrideo.tv/4e160454-ffee-4efc-beb6-a141b0343f51_0_HLS/manifest
 http://185.249.173.133:3333/play/a0a8/index.m3u8
 #EXTINF:-1 group-title="Кино", Timeless Dizi
 http://tv.ttk.mx:9189
+#EXTINF:-1 group-title="Кино", Viasat Kino Comedy HD
+http://138.201.201.47//playlist.php?id=viasat_comedy
+#EXTINF:-1 group-title="Кино", Viasat Kino World
+http://138.201.201.47//playlist.php?id=viasat_world
 #EXTINF:-1 group-title="Кино", viju TV1000
 http://flussonic.mkpnet.ru/tv-aab84159a39fbe84/video.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", viju TV1000 action
 http://flussonic.mkpnet.ru/tv-0991ea2ac6292de8/video.m3u8
 #EXTINF:-1 group-title="Кино", viju TV1000 русское
 http://flussonic.mkpnet.ru/tv-7510472b0133abb2/video.m3u8
+#EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Comedy
+https://stream2.somon.tv/vipcomedy/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Comedy HD
 http://flussonic.mkpnet.ru/tv-c385ec3bab3a3605/video.m3u8
+#EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Megahit
+http://185.249.173.133:3333/play/a0ao/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Megahit HD
 http://flussonic.mkpnet.ru/tv-3d1cedf99303d057/video.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Premiere
-http://185.249.173.133:3333/play/a071/index.m3u8
-#EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Premiere HD
 http://flussonic.mkpnet.ru/tv-e107d21a90cb808f/video.m3u8
+#EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Premiere HD
+http://185.249.173.133:3333/play/a071/index.m3u8
+#EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Serial
+http://185.249.173.133:3333/play/a07c/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", viju+ Serial HD
-https://cdn.rostelekom-cdn.sbs/live/f8Mj5BrsakQa0sKH.m3u8
+http://176.113.48.221:8986/68
 #EXTINF:-1 group-title="Кино" tvg-id="blokbaster", Блокбастер HD
 https://cdn.rostelekom-cdn.sbs/live/EXf8df8Ays2quV44.m3u8
 #EXTINF:-1 group-title="Кино", Видеокассета HD
@@ -118,9 +124,9 @@ http://185.121.1.163:8083/Kinomiks/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinopokaz" audio-track="rus", Кинопоказ
 http://tv.ttk.mx:9150
 #EXTINF:-1 group-title="Кино" tvg-id="kinopremiera-hd" audio-track="rus", Кинопремьера
-http://tv.ttk.mx:9162
-#EXTINF:-1 group-title="Кино" tvg-id="kinopremiera-hd" audio-track="rus", Кинопремьера HD
 https://flussonic.mkpnet.ru/tv-9ce3a8f02ef8b592/video.m3u8
+#EXTINF:-1 group-title="Кино" tvg-id="kinopremiera-hd" audio-track="rus", Кинопремьера HD
+http://tv.ttk.mx:9162
 #EXTINF:-1 group-title="Кино" tvg-id="kinosvidanie", Киносвидание
 https://flussonic.mkpnet.ru/tv-be2ba983babad866/video.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinosezon", КиноСезон
@@ -132,7 +138,7 @@ https://flussonic.mkpnet.ru/tv-6ce856c1beb9ee89/video.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinosemiya" audio-track="rus", Киносемья HD
 http://185.121.1.163:8083/Kinosemya/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinoseria" audio-track="rus", Киносерия
-https://fs.uplink.kz/kinoseria/mono.m3u8?token=onlinetv
+https://flussonic.mkpnet.ru/tv-0d68bd6ff79ee87d/video.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinouzhas" audio-track="rus", Киноужас
 http://185.121.1.163:8083/Kinouzhas/index.m3u8
 #EXTINF:-1 group-title="Кино" tvg-id="kinoxit" audio-track="rus", Кинохит
@@ -151,6 +157,8 @@ http://178.134.1.158:8081/mosfilm/index.m3u8
 http://185.121.1.163:8083/MuzhskoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Мужское кино HD
 http://176.113.48.221:8986/136
+#EXTINF:-1 group-title="Кино", Наш кинопоказ HD
+https://fr-01.smotret-televizor.sbs/live/74DrOlHo82iXjIqI.m3u8
 #EXTINF:-1 group-title="Кино", Наше новое кино
 http://185.121.1.163:8083/NasheNovoeKino/index.m3u8
 #EXTINF:-1 group-title="Кино", НСТ
@@ -161,6 +169,10 @@ http://cdn.ntv.ru/th_serial/mono.m3u8
 http://178.134.1.158:8081/ntvhit/index.m3u8
 #EXTINF:-1 group-title="Кино", Остросюжетное HD
 https://cdn.rostelekom-cdn.sbs/live/Uqs0VMNbBF9Lustw.m3u8
+#EXTINF:-1 group-title="Кино", Премиальное
+https://fr-01.smotret-televizor.sbs/live/_TE3bAx9C49A4J32.m3u8
+#EXTINF:-1 group-title="Кино", Премиальное HD
+https://cdn.rostelekom-cdn.sbs/live/uAxr1aJ8BUhRi1yt.m3u8
 #EXTINF:-1 group-title="Кино" audio-track="rus", Ретро
 http://178.217.49.14:6001/play/56/index.m3u8
 #EXTINF:-1 group-title="Кино", Родное кино
@@ -195,5 +207,7 @@ http://178.134.1.158:8081/TVXXI/index.m3u8
 http://88.218.242.237:8001/feniks_plus_kino_HD
 #EXTINF:-1 group-title="Кино", Хит
 http://176.113.48.221:8986/54
+#EXTINF:-1 group-title="Кино", Хит HD
+https://cdn.rostelekom-cdn.sbs/live/LYA0VNZSTJ5kPNbY.m3u8
 #EXTINF:-1 group-title="Кино", Шокирующее HD
 https://cdn.rostelekom-cdn.sbs/live/xFIkHiO8SMRnPXMd.m3u8

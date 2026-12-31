@@ -5,8 +5,6 @@ https://t.me/loganettv_support2
 https://t.me/loganettv_original
 #EXTINF:-1 group-title="Детям" audio-track="rus", Ani
 http://tv.ttk.mx:9049
-#EXTINF:-1 group-title="Детям", Anime TV
-https://autopilot.catcast.tv/content/43382/index.m3u8?token=31bfc5cb69644d457aa25f19ec53f7fe
 #EXTINF:-1 group-title="Детям", Baby Time
 http://178.134.1.158:8081/babytime/index.m3u8
 #EXTINF:-1 group-title="Детям", Cartoon Classics
@@ -15,8 +13,8 @@ http://176.113.48.221:8986/142
 http://45.132.87.69:8080/cartoon_network/index.m3u8
 #EXTINF:-1 group-title="Детям", Da Vinci
 http://tv.ttk.mx:9188
-#EXTINF:-1 group-title="Детям", ducktv
-https://cdn.rostelekom-cdn.sbs/live/PQ3aM5m7ngJuxxRm.m3u8
+#EXTINF:-1 group-title="Детям", FamilyJam HD
+https://fr-01.smotret-televizor.sbs/live/NXV3lf360dKhkUN1.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Gulli Girl
 https://flussonic.mkpnet.ru/tv-d66fcf59f2f4c966/video.m3u8
 #EXTINF:-1 group-title="Детям", JimJam
@@ -35,17 +33,19 @@ http://flu.oneitv.cfd:8080/one7/index.m3u8
 https://hls-stream.tvigle.ru/sumiko/lvl0/index.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", TiJi
 http://flussonic.mkpnet.ru/tv-3848dd8604a262e0/video.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="v-gostiax-u-skazki", В гостях у сказки
+https://cdn.rostelekom-cdn.sbs/live/mWtu_6o0L9w-UDBR.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="detsky-mir" audio-track="rus", Детский мир
 http://tv.ttk.mx:9063
 #EXTINF:-1 group-title="Детям" tvg-id="detkinoint-tviksel", Детское кино Int.
 http://195.209.212.23:8081/hls/Detskoe_Kino_int/playlist.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="karusel", Карусель
 http://31.131.141.195:8000/play/1080/index.m3u8
+#EXTINF:-1 group-title="Детям" tvg-id="karusel", Карусель HD
+https://cdn.rostelekom-cdn.sbs/live/PD1PY3eqhMmRX1Kr.m3u8
 #EXTINF:-1 group-title="Детям" tvg-id="karusel" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Карусель (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_KARUSEL/variant.m3u8
-#EXTINF:-1 group-title="Детям", Лева HD
-https://cdn.rostelekom-cdn.sbs/live/Y8L4z6PHPSWK5g6Q.m3u8
 #EXTINF:-1 group-title="Детям" audio-track="rus", Мама
 http://tv.ttk.mx:9055
 #EXTINF:-1 group-title="Детям", Мамонтенок

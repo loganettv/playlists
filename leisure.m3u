@@ -7,24 +7,28 @@ https://t.me/loganettv_original
 http://tv.ttk.mx:9099
 #EXTINF:-1 group-title="Развлечение" tvg-id="2na2" audio-track="rus", 2x2 HD
 http://185.23.80.23:8080/2x2/index.m3u8
+#EXTINF:-1 group-title="Развлечение", Discovery
+https://fr-01.smotret-televizor.sbs/live/gTmafoL1ICE4TdJH.m3u8
 #EXTINF:-1 group-title="Развлечение", Discovery HD
-http://91.205.196.18:8000/play/a023
+http://138.201.201.47//playlist.php?id=discovery-channel-hd
 #EXTINF:-1 group-title="Развлечение", Epic
 https://cdn.rostelekom-cdn.sbs/live/ITOD_HetFWMqD7R_.m3u8
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", RTG
 http://194.158.222.36:6039/
-#EXTINF:-1 group-title="Развлечение" audio-track="rus", TLC
-http://91.205.196.18:8000/play/a027
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", TLC HD
 https://cdn.rostelekom-cdn.sbs/live/0O4gp66s9Jjc3MYk.m3u8
+#EXTINF:-1 group-title="Развлечение", Travel Channel HD
+https://fr-01.smotret-televizor.sbs/live/IFhbXNzuU_cN8dtp.m3u8
 #EXTINF:-1 group-title="Развлечение", TVM Channel
 http://cdn-01.bonus-tv.ru/tvm_edge/index.m3u8
-#EXTINF:-1 group-title="Развлечение" tvg-id="anekdottv", Анекдот ТВ
+#EXTINF:-1 group-title="Развлечение" tvg-id="anekdottv", Анекдот ТВ HD
 https://cdn.rostelekom-cdn.sbs/live/Tm7Gq2yV9TKU25v8.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="voprosy-i-otvety", Вопросы и ответы
 http://178.217.49.14:6001/play/60/index.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="vremia" audio-track="rus", Время
 http://45.11.139.43:8555/vremya/index.m3u8
+#EXTINF:-1 group-title="Развлечение" tvg-id="glazami-turista", Глазами туриста HD
+https://cdn.rostelekom-cdn.sbs/live/Brupr2ezVoGl8cO1.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="domashny", Домашний
 http://flussonic.mkpnet.ru/tv-b515ccce67923f8a/video.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="domashny" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", Домашний (Архив)
@@ -34,6 +38,8 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_DOMASHNIY/variant.m3u8
 https://cdn.rostelekom-cdn.sbs/live/H0GKepyDObA0jtvG.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="kaleydoskop-tv", Калейдоскоп ТВ
 http://cdn-01.bonus-tv.ru/Kaleidoskop_edge/index.m3u8
+#EXTINF:-1 group-title="Развлечение" tvg-id="kvn-tv", КВН ТВ
+https://fs.uplink.kz/kvn_tv/mono.m3u8?token=onlinetv
 #EXTINF:-1 group-title="Развлечение", Красная линия
 http://s55766.cdn.ngenix.net/s55766-media-origin/rline_high/index.m3u8
 #EXTINF:-1 group-title="Развлечение", Ностальгия
@@ -43,7 +49,7 @@ http://cdn.ntv.ru/th_pravo/mono.m3u8
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", НТВ-Стиль
 http://cdn.ntv.ru/th_style/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="Развлечение", Перец Int.
-https://autopilot.catcast.tv/content/42527/index.m3u8?token=a9c9bd9c77b3b487f0316fdc35cc358b
+http://91.205.196.18:8000/play/a01d
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", Поехали!
 http://5.188.159.128:8070/bridgetv/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Развлечение", Продвижение
@@ -65,7 +71,7 @@ http://tv.ttk.mx:9044
 #EXTINF:-1 group-title="Развлечение", СТС
 http://85.117.61.84/sts/index.m3u8
 #EXTINF:-1 group-title="Развлечение", СТС HD
-https://cdn.rostelekom-cdn.sbs/live/rdN0MrnJ3YAVL-vu.m3u8
+http://91.205.196.18:8000/play/a019
 #EXTINF:-1 group-title="Развлечение" tvg-id="sts" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", СТС (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_STS/variant.m3u8
@@ -85,11 +91,11 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_SUPER/variant.m3u8
 http://tv.ttk.mx:9056
 #EXTINF:-1 group-title="Развлечение", ТВ3
 http://91.205.196.18:8000/play/a02p
-#EXTINF:-1 group-title="Развлечение", ТВ3 HD
-https://cdn.rostelekom-cdn.sbs/live/5Cf5MNBeBSqYBzRe.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="tv3-ru" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТВ3 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 https://zabava-htlive.cdn.ngenix.net/hls/CH_TV3/variant.m3u8
+#EXTINF:-1 group-title="Развлечение", Театр
+https://cdn.rostelekom-cdn.sbs/live/e0SrDjakVqv1ML2N.m3u8
 #EXTINF:-1 group-title="Развлечение", Телепутешествия
 https://cdn.rostelekom-cdn.sbs/live/VAKZmSovoMeufxQR.m3u8
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", ТНТ
@@ -103,8 +109,6 @@ https://zabava-htlive.cdn.ngenix.net/hls/CH_TNT/variant.m3u8
 https://cdn.rostelekom-cdn.sbs/live/841Fzvodb3DffZZ-.m3u8
 #EXTINF:-1 group-title="Развлечение" audio-track="rus", ТНТ4
 http://85.117.61.84/tnt4/index.m3u8
-#EXTINF:-1 group-title="Развлечение" audio-track="rus", ТНТ4 HD
-https://cdn.rostelekom-cdn.sbs/live/ETd_y0koa08GnQl1.m3u8
 #EXTINF:-1 group-title="Развлечение" tvg-id="tnt4-pl7" catchup="append" catchup-days="7" catchup-source="?offset=-${offset}&utcstart=${timestamp}", ТНТ4 +7 (Архив)
 #EXTVLCOPT:http-user-agent=WINK/1.40.1 (AndroidTV/9) HlsWinkPlayer
 http://zabava-htlive.cdn.ngenix.net/hls/CH_TNT4_7/variant.m3u8
@@ -126,14 +130,20 @@ http://live-vgtrksmotrim.cdnvideo.ru/vgtrksmotrim/smotrim-live-04-srt.smil/track
 http://tv.ttk.mx:9088
 #EXTINF:-1 group-title="Знания" tvg-id="365-dnej" audio-track="rus", 365 дней
 http://176.113.48.221:8986/135
+#EXTINF:-1 group-title="Знания" audio-track="rus", Animal Planet
+https://fr-01.smotret-televizor.sbs/live/UJw5brwLnWZ9MxSG.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Animal Planet HD
 http://91.205.196.18:8000/play/a029
 #EXTINF:-1 group-title="Знания" audio-track="rus", Big Planet
 http://176.113.48.221:8986/87
+#EXTINF:-1 group-title="Знания" audio-track="rus", Big Planet HD
+https://fr-01.smotret-televizor.sbs/live/0A5F1H2ScVUyC0wQ.m3u8
 #EXTINF:-1 group-title="Знания", Curiosity Stream HD
 http://88.218.242.237:8001/Curiosity_Stream_HD
 #EXTINF:-1 group-title="Знания", DocuBox
 https://cdn.rostelekom-cdn.sbs/live/zx95g_74nJlxp6yF.m3u8
+#EXTINF:-1 group-title="Знания", Love Nature
+https://jmp2.uk/stvp-USBA3400003IP
 #EXTINF:-1 group-title="Знания" audio-track="rus", Luxury
 https://s1.tv-nano.com/Luxury_rec/tracks-v3a1/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Nano
@@ -145,9 +155,11 @@ http://91.205.196.18:8000/play/a024
 #EXTINF:-1 group-title="Знания" audio-track="rus", National Geographic Wild
 http://91.205.196.18:8000/play/a02a
 #EXTINF:-1 group-title="Знания" audio-track="rus", RTД
-https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
-#EXTINF:-1 group-title="Знания" audio-track="rus", RTД HD
 http://rt-doc.rttv.com/dvr/rtdru/rtdru1080.m3u8
+#EXTINF:-1 group-title="Знания" audio-track="rus", RTД HD
+https://flussonic.mkpnet.ru/tv-501eac834b24c3cf/video.m3u8
+#EXTINF:-1 group-title="Знания", Terra
+http://138.201.201.47//playlist.php?id=terra
 #EXTINF:-1 group-title="Знания" audio-track="rus", The Explorers
 https://sofast-yupptv.vgcdn.net/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/4804aca3-dd54-43d1-8caa-0b836a76d9e9/manifest.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", The Explorers HD
@@ -155,9 +167,9 @@ http://88.218.242.237:8001/The_Explorers_HD
 #EXTINF:-1 group-title="Знания", Trace Sport Stars
 http://176.113.48.221:8986/63
 #EXTINF:-1 group-title="Знания", TV BRICS
-http://185.23.80.23:8080/TVBRICS/index.m3u8
-#EXTINF:-1 group-title="Знания", TV BRICS HD
 http://brics.bonus-tv.ru/cdn/brics/russian/tracks-v1a1/mono.m3u8
+#EXTINF:-1 group-title="Знания", TV BRICS HD
+http://185.23.80.23:8080/TVBRICS/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Univer
 http://cdn.universmotri.ru/live/mq.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Знания", viju Explore
@@ -166,12 +178,16 @@ http://flussonic.mkpnet.ru/tv-7c57a4c3f9a896ea/video.m3u8
 http://flussonic.mkpnet.ru/tv-687ba838ca927b9a/video.m3u8
 #EXTINF:-1 group-title="Знания", viju Nature
 http://flussonic.mkpnet.ru/tv-7a85ea25208f5bf7/video.m3u8
+#EXTINF:-1 group-title="Знания", viju+ Planet
+http://185.249.173.133:3333/play/a07b/index.m3u8
+#EXTINF:-1 group-title="Знания", viju+ Planet HD
+http://176.113.48.221:8986/98
 #EXTINF:-1 group-title="Знания" audio-track="rus", Zooпарк
 http://85.117.61.84/zoo/index.m3u8
-#EXTINF:-1 group-title="Знания" tvg-id="akwatv", Аква ТВ
-https://cdn.rostelekom-cdn.sbs/live/mw5eOKcsOubOROJe.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="akwatv", Аква ТВ HD
 http://stitch.teletarget.ru/vintera/aquatv/index.m3u8
+#EXTINF:-1 group-title="Знания" tvg-id="arsenaltv", Арсенал HD
+https://cdn.rostelekom-cdn.sbs/live/3f7FsDbJJkfSB-Vj.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="art-tv", Арт
 http://185.23.80.23:8080/ART/index.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="bolshaya-azia" audio-track="rus", Большая Азия
@@ -180,18 +196,16 @@ https://live-bigasia.cdnvideo.ru/bigasia/bigasia.smil/tracks-v1a1/mono.m3u8
 https://cdn.rostelekom-cdn.sbs/live/WZdo5DrpuerQiaH-.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="doktor", Доктор
 http://45.11.139.43:8555/doctor/index.m3u8
-#EXTINF:-1 group-title="Знания" tvg-id="doktor", Доктор HD
-https://cdn.rostelekom-cdn.sbs/live/yM755ifgvF10i1Ft.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="domashnie-zhivotnye", Домашние животные
-https://cdn.rostelekom-cdn.sbs/live/OojBJJeAWc56hTxk.m3u8
+http://tv.ttk.mx:9035
 #EXTINF:-1 group-title="Знания" tvg-id="dumatv" audio-track="rus", Дума ТВ
-http://185.23.80.23:8080/DumaTV/index.m3u8
+http://tv.ttk.mx:9190
 #EXTINF:-1 group-title="Знания" tvg-id="ege-tv", ЕГЭ ТВ
 http://tv.streams.baikal-telecom.net:8080/RT_DOC/index.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="zhivaya-planeta" audio-track="rus", Живая планета
 https://cdn.rostelekom-cdn.sbs/live/AUROCpTCTMOh-DeR.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="zhivi-aktivno" audio-track="rus", Живи активно
-http://185.249.173.133:3333/play/a08l/index.m3u8
+http://176.113.48.221:8986/55
 #EXTINF:-1 group-title="Знания" tvg-id="zhivi-aktivno" audio-track="rus", Живи активно HD
 http://flussonic.mkpnet.ru/tv-fa810958620d77d8/video.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="zvezda-plus" audio-track="rus", Звезда Плюс
@@ -210,8 +224,6 @@ https://cdn.rostelekom-cdn.sbs/live/7IDmoqj1CjbNE-Oz.m3u8
 https://live-4.otcnet.ru/504/135/480p/index.m3u8
 #EXTINF:-1 group-title="Знания" tvg-id="kongresstv" audio-track="rus", Конгресс ТВ HD
 https://live-4.otcnet.ru/504/135/1080p/index.m3u8
-#EXTINF:-1 group-title="Знания" tvg-id="kto-est-kto", Кто есть кто
-https://cdn.rostelekom-cdn.sbs/live/wiHBNats6iy1Hsdh.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", ЛДПР ТВ
 http://tv.ttk.mx:9101
 #EXTINF:-1 group-title="Знания" audio-track="rus", ЛДПР ТВ HD
@@ -225,31 +237,33 @@ http://tv.ttk.mx:9087
 #EXTINF:-1 group-title="Знания" audio-track="rus", Наука
 http://178.134.1.158:8081/nauka/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Неизвестная планета
-https://stitch.teletarget.ru/peerstv/terra/index.m3u8
-#EXTINF:-1 group-title="Знания" audio-track="rus", Неизвестная планета HD
 http://stitch.teletarget.ru/api/v1/hls/vintera/neplaneta/index.m3u8
+#EXTINF:-1 group-title="Знания" audio-track="rus", Неизвестная планета HD
+https://stitch.teletarget.ru/peerstv/terra/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Неизвестная Россия
 http://cdn2.ntv.ru/unknown_russia/tracks-v1a1/mono.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Неизвестная Россия HD
 http://185.23.80.23:8080/NeizvestnayaRossia/index.m3u8
-#EXTINF:-1 group-title="Знания", Океан
-https://cdn.rostelekom-cdn.sbs/live/qA3kwbubPUyFjdw9.m3u8
 #EXTINF:-1 group-title="Знания", Открытый мир
 http://v4.proofix.ru/0mir/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Победа
 https://streaming.thestream.cyou/live/43-req_offset_28000000-req_window_0-3k_v5.m3u8
+#EXTINF:-1 group-title="Знания" audio-track="rus", Полет ТВ
+https://cdn.rostelekom-cdn.sbs/live/KnVXTUcdkZ32cCBi.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Полет ТВ HD
 http://stitch.teletarget.ru/vintera/flighttv/index.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", ПРНК
 https://serv25.vintera.tv/1pnk/prnk/chunks.m3u8
+#EXTINF:-1 group-title="Знания", Про бизнес
+https://tv-streaming.bsh.ru:21938/probusiness/probusiness.stream/chunklist.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Просвещение
 https://cdn-01.bonus-tv.ru/prosveschenie_edge/index.m3u8
 #EXTINF:-1 group-title="Знания", Ратник HD
 http://tv.ttk.mx:9106
 #EXTINF:-1 group-title="Знания" audio-track="rus", РЖД ТВ
-http://hls-tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
-#EXTINF:-1 group-title="Знания" audio-track="rus", РЖД ТВ HD
 http://hls.tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
+#EXTINF:-1 group-title="Знания" audio-track="rus", РЖД ТВ HD
+http://hls-tva.cdnvideo.ru/tva/tvahd.sdp/playlist.m3u8
 #EXTINF:-1 group-title="Знания", Тайны Галактики
 https://livestream.galaxytv.ug/jikonkone/chunklist_w518448902.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Терра Инкогнита
@@ -262,8 +276,6 @@ http://tv.ttk.mx:9151
 https://flussonic.mkpnet.ru/tv-025f6f42ae5bcfc6/video.m3u8
 #EXTINF:-1 group-title="Знания" audio-track="rus", Успех
 https://flussonic.mkpnet.ru/tv-324fe9acc597fbc1/video.m3u8
-#EXTINF:-1 group-title="Хобби", English Club TV HD
-http://138.201.201.47//playlist.php?id=english-club-tv
 #EXTINF:-1 group-title="Хобби" audio-track="rus", Fashion TV
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
 #EXTINF:-1 group-title="Хобби", HGTV HD
@@ -282,14 +294,22 @@ http://flussonic.mkpnet.ru/tv-319cadb3fff5fb3e/video.m3u8
 https://cdn.rostelekom-cdn.sbs/live/cKCGeNdrEJHa-XtU.m3u8
 #EXTINF:-1 group-title="Хобби", Дикая рыбалка HD
 https://cdn.rostelekom-cdn.sbs/live/-_ZZHLMgsf6KwZFu.m3u8
+#EXTINF:-1 group-title="Хобби" tvg-id="dikiy", Дикий
+http://176.113.48.221:8986/80
 #EXTINF:-1 group-title="Хобби" tvg-id="drive", Драйв
 http://tv.ttk.mx:9039
 #EXTINF:-1 group-title="Хобби" tvg-id="eda", Еда
 https://cdn.rostelekom-cdn.sbs/live/Tn54QbM8aRPSHg7l.m3u8
+#EXTINF:-1 group-title="Хобби" tvg-id="zhivi", Живи! HD
+http://176.113.48.221:8986/55
 #EXTINF:-1 group-title="Хобби" tvg-id="zagorodnaya-zhizn" audio-track="rus", Загородная жизнь
 http://185.57.68.33/40/mpegts
+#EXTINF:-1 group-title="Хобби" tvg-id="zagorodny", Загородный HD
+https://cdn.rostelekom-cdn.sbs/live/EnqjobTDoUod9VFb.m3u8
 #EXTINF:-1 group-title="Хобби" tvg-id="kuxnia-tv", Кухня
 http://91.205.196.18:8000/play/a02b
+#EXTINF:-1 group-title="Хобби" tvg-id="kuxnia-tv", Кухня HD
+https://cdn.rostelekom-cdn.sbs/live/i9rzikRXtw-9PuBL.m3u8
 #EXTINF:-1 group-title="Хобби", Мужской
 https://fonbet.mediacdn.ru/live/muzhskoi/playlist.m3u8
 #EXTINF:-1 group-title="Хобби" audio-track="rus", Наша тема
@@ -300,12 +320,12 @@ http://live-3.otcnet.ru/nashatema/index.m3u8
 http://194.158.222.36:6093/
 #EXTINF:-1 group-title="Хобби", Охота и рыбалка
 http://85.117.61.84/oxotaribalka/index.m3u8
-#EXTINF:-1 group-title="Хобби" audio-track="rus", Охотник и рыболов
-http://91.205.196.18:8000/play/a028
-#EXTINF:-1 group-title="Хобби" audio-track="rus", Охотник и рыболов HD
+#EXTINF:-1 group-title="Хобби", Охотник и рыболов HD
 https://cdn.rostelekom-cdn.sbs/live/eRHIBEVOAUbHUL8-.m3u8
 #EXTINF:-1 group-title="Хобби" audio-track="rus", Пес и Ко
 http://88.218.242.237:8001/pes-i-ko
+#EXTINF:-1 group-title="Хобби", Рыболов HD
+https://cdn.rostelekom-cdn.sbs/live/CsMbLAnVWqH_OdLv.m3u8
 #EXTINF:-1 group-title="Хобби", Сити Эдем — МедЗдрав
 https://cityeden.catcast.tv/content/47519/index.m3u8?password=loganet
 #EXTINF:-1 group-title="Хобби" audio-track="rus", Телекафе
